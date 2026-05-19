@@ -23,3 +23,5 @@ I do not own the DLC, so I cannot confirm if it works there. Please back up your
 ## Author’s Notes
 I made this mod because I needed it myself and couldn’t find one that works for the current game version.
 This mod is easy to edit. If you have any issues or want more multiplier options, just leave a comment—I’ll check when I’m free.
+
+nexu web_url:*https://www.nexusmods.com/eldenring/mods/9406*
